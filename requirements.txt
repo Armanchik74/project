@@ -1,0 +1,4 @@
+SpeechRecognition==3.10.0
+pydub==0.25.1
+python-docx==0.8.11
+openai==0.28.0  # можно новее версию, Codex ее знает лучше
